@@ -45,8 +45,8 @@ Technical documentation for developers and contributors.
 - **[Developer Guide](Developer-Guide)** - Architecture, design patterns, and development workflow
 - **[API Reference](API-Reference)** - Complete API documentation
 - **[Contributing Guide](Contributing)** - How to contribute to the project
-- **[Code Style Guide](Code-Style)** - Coding standards and conventions
-- **[Testing Guide](Testing)** - How to write and run tests
+- **[Code Style Guide](Code-Style-Guide)** - Coding standards and conventions
+- **[Testing Guide](Testing-Guide)** - How to write and run tests
 
 ### For DevOps & Deployment
 
@@ -54,9 +54,9 @@ Guides for deploying and maintaining the Repo Rescue Showcase in production.
 
 - **[Deployment Guide](Deployment)** - Deploy to various environments
 - **[Configuration Reference](Configuration-Reference)** - All configuration options
-- **[Performance Tuning](Performance)** - Optimize for production workloads
-- **[Monitoring & Logging](Monitoring)** - Set up observability
-- **[Security Guide](Security)** - Security best practices and hardening
+- **[Performance Tuning](Performance-Tuning)** - Optimize for production workloads
+- **[Monitoring & Logging](Monitoring-Logging)** - Set up observability
+- **[Security Guide](Security-Guide)** - Security best practices and hardening
 
 ### For Project Managers & Stakeholders
 
@@ -66,7 +66,7 @@ High-level information about the project.
 - **[Architecture Overview](Architecture)** - High-level system architecture
 - **[Release Notes](Release-Notes)** - What's new in each version
 - **[Roadmap](Roadmap)** - Planned features and timeline
-- **[Team & Contributors](Team)** - Meet the team behind the project
+- **[Team & Contributors](Team-Contributors)** - Meet the team behind the project
 
 ---
 
@@ -83,7 +83,7 @@ Quick links to accomplish common tasks:
 | Contribute code | [Contributing Guide](Contributing) | Intermediate |
 | Report a bug | [Issue Reporting](Issue-Reporting) | Beginner |
 | Request a feature | [Feature Requests](Feature-Requests) | Beginner |
-| Optimize performance | [Performance Tuning](Performance) | Advanced |
+| Optimize performance | [Performance Tuning](Performance-Tuning) | Advanced |
 
 ---
 
@@ -109,8 +109,6 @@ Quick links to accomplish common tasks:
 | **Documentation** | ✅ Complete |
 | **License** | Proprietary |
 
-**[View Full Status Dashboard →](Status-Dashboard)**
-
 ---
 
 ## 🌟 Key Features
@@ -124,8 +122,6 @@ Discover what makes the Repo Rescue Showcase powerful and easy to use:
 - **Automated Quality:** GitHub Actions ensure ongoing quality and consistency
 - **Best Practices:** Demonstrates The GitPolish Protocol™ in action
 - **Community Ready:** Complete with issue templates, PR templates, and contribution guidelines
-
-**[Explore All Features →](Features)**
 
 ---
 
@@ -153,9 +149,9 @@ Choose a learning path based on your role and goals:
 
 1. Review the [Architecture Overview](Architecture)
 2. Study the [Deployment Guide](Deployment)
-3. Configure [Monitoring & Logging](Monitoring)
-4. Review [Security Guide](Security)
-5. Optimize with [Performance Tuning](Performance)
+3. Configure [Monitoring & Logging](Monitoring-Logging)
+4. Review [Security Guide](Security-Guide)
+5. Optimize with [Performance Tuning](Performance-Tuning)
 
 ---
 
@@ -189,7 +185,7 @@ Choose a learning path based on your role and goals:
 
 - [GitPolish Protocol Suite](https://github.com/leonidas-esquire/GitPolish-Protocol-Suite) - Complete protocol documentation
 - [Best Practices Guide](Best-Practices) - Repository management best practices
-- [Template Repository](Template) - Use this as a template for your projects
+
 
 ---
 
